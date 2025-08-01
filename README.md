@@ -2,6 +2,10 @@
 
 A simplified social media front-end application built with **React**, **Tailwind CSS**, and **Framer Motion**. Users can create, edit, and delete posts, with a clean interface and dark/light theme toggle.
 
+## Live Demo
+
+👉 [Click here to visit the deployed app](https://code-leap-network-blush.vercel.app/)
+
 ## Features
 
 - Username-based login (no authentication)
